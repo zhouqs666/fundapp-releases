@@ -1,0 +1,9 @@
+{
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apkUrl": "https://zhouqs666.github.io/fundapp-releases/fundapp-1.5-release.apk",
+  "notes": "新增净值走势/业绩表现自定义时间区间；应用内自动更新已启用（GitHub Pages）",
+  "size": 11353956,
+  "md5": "37341a8d9668a0f8e60a597367828bc0",
+  "minSupportedVersionCode": 1
+}
